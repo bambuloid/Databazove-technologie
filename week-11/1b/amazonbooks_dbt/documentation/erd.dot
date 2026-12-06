@@ -1,0 +1,19 @@
+digraph G { graph [rankdir=LR,bgcolor=white,pad=.3,nodesep=.35,ranksep=.65]; node [shape=record,fontname="DejaVu Sans",style=filled,fillcolor="#eef4f7"]; edge [fontname="DejaVu Sans",fontsize=10,dir=both,arrowtail=crow,arrowhead=tee];
+fact_ratings [label="{fact_ratings|rating_id PK\luser_id FK\lisbn FK\ldate_id FK\ltime_id FK\lrating\l}"];
+dim_user [label="{dim_user|user_id PK\lfirst_name\llast_name\lage\lage_group\lgender\loccupation_id FK\leducation_id FK\l}"];
+dim_book [label="{dim_book|isbn PK\ltitle\lrelease_year\lauthor_id FK\lpublisher_id FK\l}"];
+dim_date [label="{dim_date|date_id PK\lfull_date\lday\lmonth\lmonth_name\lquarter\lyear\lweek\lday_of_week\lday_name\l}"];
+dim_time [label="{dim_time|time_id PK\lfull_time\lhour\lminute\ltime_of_day\l}"];
+sdim_occupation [label="{sdim_occupation|occupation_id PK\loccupation_name\l}"];
+sdim_education [label="{sdim_education|education_id PK\leducation_name\l}"];
+sdim_author [label="{sdim_author|author_id PK\lauthor_name\l}"];
+sdim_publisher [label="{sdim_publisher|publisher_id PK\lpublisher_name\l}"];
+fact_ratings -> dim_user;
+fact_ratings -> dim_book;
+fact_ratings -> dim_date;
+fact_ratings -> dim_time;
+dim_user -> sdim_occupation;
+dim_user -> sdim_education;
+dim_book -> sdim_author;
+dim_book -> sdim_publisher;
+}

@@ -1,0 +1,103 @@
+version: 2
+
+models:
+  - name: sdim_occupation
+    columns:
+      - name: occupation_id
+        data_tests: [unique, not_null]
+
+  - name: sdim_education
+    columns:
+      - name: education_id
+        data_tests: [unique, not_null]
+
+  - name: sdim_author
+    columns:
+      - name: author_id
+        data_tests: [unique, not_null]
+
+  - name: sdim_publisher
+    columns:
+      - name: publisher_id
+        data_tests: [unique, not_null]
+
+  - name: dim_user
+    columns:
+      - name: user_id
+        data_tests: [unique, not_null]
+      - name: occupation_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('sdim_occupation')
+                field: occupation_id
+      - name: education_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('sdim_education')
+                field: education_id
+
+  - name: dim_book
+    columns:
+      - name: isbn
+        data_tests: [unique, not_null]
+      - name: author_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('sdim_author')
+                field: author_id
+      - name: publisher_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('sdim_publisher')
+                field: publisher_id
+
+  - name: dim_date
+    columns:
+      - name: date_id
+        data_tests: [unique, not_null]
+
+  - name: dim_time
+    columns:
+      - name: time_id
+        data_tests: [unique, not_null]
+
+  - name: fact_ratings
+    columns:
+      - name: rating_id
+        data_tests: [unique, not_null]
+      - name: user_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_user')
+                field: user_id
+      - name: isbn
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_book')
+                field: isbn
+      - name: date_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_id
+      - name: time_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_time')
+                field: time_id
+      - name: rating
+        data_tests: [not_null]

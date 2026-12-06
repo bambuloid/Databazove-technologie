@@ -1,0 +1,77 @@
+[0m11:05:57.947282 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000257F245DE80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000257EFFE8E10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000257F4E1B890>]}
+
+
+============================== 11:05:57.956772 | c29aba28-4dff-42ff-a26d-3db3b611d9c9 ==============================
+[0m11:05:57.956772 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m11:05:57.957979 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Adam\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt init dbt_northwind', 'log_path': 'logs'}
+[0m11:05:57.958806 [debug] [MainThread]: Tracking: tracking
+[0m11:05:58.021800 [debug] [MainThread]: Starter project path: C:\Users\Adam\miniconda3\envs\week10\Lib\site-packages\dbt\include\starter_project
+[0m11:05:58.048519 [info ] [MainThread]: Setting up your profile.
+[0m11:06:23.857182 [info ] [MainThread]: Profile dbt_northwind written to C:\Users\Adam\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m11:06:23.863976 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m11:06:23.865802 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m11:06:23.868044 [info ] [MainThread]: python version: 3.14.10
+[0m11:06:23.871899 [info ] [MainThread]: python path: C:\Users\Adam\miniconda3\envs\week10\python.exe
+[0m11:06:23.875250 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m11:06:23.969199 [info ] [MainThread]: Using profiles dir at C:\Users\Adam\.dbt
+[0m11:06:23.970284 [info ] [MainThread]: Using profiles.yml file at C:\Users\Adam\.dbt\profiles.yml
+[0m11:06:23.971108 [info ] [MainThread]: Using dbt_project.yml file at D:\PROJEKT\program\databazove\2. rocnik\Databazove-technologie\week-10\1d\dbt_northwind\dbt_project.yml
+[0m11:06:23.973605 [info ] [MainThread]: adapter type: postgres
+[0m11:06:23.974465 [info ] [MainThread]: adapter version: 1.11.0
+[0m11:06:24.187800 [info ] [MainThread]: Configuration:
+[0m11:06:24.188668 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m11:06:24.189351 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m11:06:24.189954 [info ] [MainThread]: Required dependencies:
+[0m11:06:24.190596 [debug] [MainThread]: Executing "git --help"
+[0m11:06:24.255108 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m11:06:24.256081 [debug] [MainThread]: STDERR: "b''"
+[0m11:06:24.257008 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m11:06:24.257778 [info ] [MainThread]: Connection:
+[0m11:06:24.258534 [info ] [MainThread]:   host: 127.0.0.1
+[0m11:06:24.259298 [info ] [MainThread]:   port: 5432
+[0m11:06:24.260030 [info ] [MainThread]:   user: postgres
+[0m11:06:24.260698 [info ] [MainThread]:   database: dbt_northwind
+[0m11:06:24.261268 [info ] [MainThread]:   schema: dbt
+[0m11:06:24.261818 [info ] [MainThread]:   connect_timeout: 10
+[0m11:06:24.262355 [info ] [MainThread]:   role: None
+[0m11:06:24.263110 [info ] [MainThread]:   search_path: None
+[0m11:06:24.264006 [info ] [MainThread]:   keepalives_idle: 0
+[0m11:06:24.264818 [info ] [MainThread]:   sslmode: None
+[0m11:06:24.265673 [info ] [MainThread]:   sslcert: None
+[0m11:06:24.266452 [info ] [MainThread]:   sslkey: None
+[0m11:06:24.267362 [info ] [MainThread]:   sslrootcert: None
+[0m11:06:24.268215 [info ] [MainThread]:   application_name: dbt
+[0m11:06:24.269123 [info ] [MainThread]:   autocommit: False
+[0m11:06:24.269924 [info ] [MainThread]:   retries: 1
+[0m11:06:24.271893 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m11:06:24.834009 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m11:06:25.479561 [debug] [MainThread]: Using postgres connection "debug"
+[0m11:06:25.480437 [debug] [MainThread]: On debug: select 1 as id
+[0m11:06:25.480947 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:06:25.556756 [debug] [MainThread]: SQL status: SELECT 1 in 0.076 seconds
+[0m11:06:25.558172 [debug] [MainThread]: On debug: Close
+[0m11:06:25.558971 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m11:06:25.559947 [info ] [MainThread]: [32mAll checks passed![0m
+[0m11:06:25.560944 [info ] [MainThread]: Your new dbt project "dbt_northwind" was created!
+Initialized new project in D:\PROJEKT\program\databazove\2. rocnik\Databazove-technologie\week-10\1d\dbt_northwind\dbt_northwind
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:06:25.562856 [debug] [MainThread]: Command `dbt init` succeeded at 11:06:25.562630 after 27.91 seconds
+[0m11:06:25.563455 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m11:06:25.564071 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000257F4EB36F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000257F3087BF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000257F08B1AE0>]}
+[0m11:06:25.565153 [debug] [MainThread]: Flushing usage events
+[0m11:06:26.253855 [debug] [MainThread]: An error was encountered while trying to flush usage events

@@ -1,0 +1,58 @@
+version: 2
+
+models:
+  - name: stg_categories
+    columns:
+      - name: categoryid
+        data_tests:
+          - unique
+          - not_null
+
+  - name: stg_customers
+    columns:
+      - name: customerid
+        data_tests:
+          - unique
+          - not_null
+
+  - name: stg_employees
+    columns:
+      - name: employeeid
+        data_tests:
+          - unique
+          - not_null
+
+  - name: stg_orderdetails
+    columns:
+      - name: orderdetailid
+        data_tests:
+          - unique
+          - not_null
+
+  - name: stg_orders
+    columns:
+      - name: orderid
+        data_tests:
+          - unique
+          - not_null
+
+  - name: stg_products
+    columns:
+      - name: productid
+        data_tests:
+          - unique
+          - not_null
+
+  - name: stg_shippers
+    columns:
+      - name: shipperid
+        data_tests:
+          - unique
+          - not_null
+
+  - name: stg_suppliers
+    columns:
+      - name: supplierid
+        data_tests:
+          - unique
+          - not_null

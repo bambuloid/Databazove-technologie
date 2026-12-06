@@ -1,0 +1,107 @@
+[0m22:05:19.437452 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002100FF4DE80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002100DAD8E10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002101290B890>]}
+
+
+============================== 22:05:19.444416 | 6cce8bf7-de07-4b88-90aa-d7380934a078 ==============================
+[0m22:05:19.444416 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m22:05:19.445172 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Adam\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt init amazonbooks_dbt', 'log_path': 'logs'}
+[0m22:05:19.445689 [debug] [MainThread]: Tracking: tracking
+[0m22:05:19.497152 [debug] [MainThread]: Starter project path: C:\Users\Adam\miniconda3\envs\week10\Lib\site-packages\dbt\include\starter_project
+[0m22:05:19.523208 [info ] [MainThread]: Setting up your profile.
+[0m22:05:50.132333 [info ] [MainThread]: Profile amazonbooks_dbt written to C:\Users\Adam\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m22:05:50.137100 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m22:05:50.137832 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m22:05:50.138193 [info ] [MainThread]: python version: 3.14.10
+[0m22:05:50.138565 [info ] [MainThread]: python path: C:\Users\Adam\miniconda3\envs\week10\python.exe
+[0m22:05:50.138998 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m22:05:50.181894 [info ] [MainThread]: Using profiles dir at C:\Users\Adam\.dbt
+[0m22:05:50.182721 [info ] [MainThread]: Using profiles.yml file at C:\Users\Adam\.dbt\profiles.yml
+[0m22:05:50.183181 [info ] [MainThread]: Using dbt_project.yml file at D:\PROJEKT\program\databazove\2. rocnik\Databazove-technologie\week-11\1b\amazonbooks_dbt\dbt_project.yml
+[0m22:05:50.186080 [info ] [MainThread]: adapter type: postgres
+[0m22:05:50.186528 [info ] [MainThread]: adapter version: 1.11.0
+[0m22:05:50.291207 [info ] [MainThread]: Configuration:
+[0m22:05:50.291792 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m22:05:50.292228 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m22:05:50.292624 [info ] [MainThread]: Required dependencies:
+[0m22:05:50.292995 [debug] [MainThread]: Executing "git --help"
+[0m22:05:50.333612 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m22:05:50.334110 [debug] [MainThread]: STDERR: "b''"
+[0m22:05:50.334459 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m22:05:50.334856 [info ] [MainThread]: Connection:
+[0m22:05:50.335257 [info ] [MainThread]:   host: 127.0.0.1
+[0m22:05:50.335660 [info ] [MainThread]:   port: 5432
+[0m22:05:50.336033 [info ] [MainThread]:   user: postgres
+[0m22:05:50.336414 [info ] [MainThread]:   database: amazonbooks_dbt
+[0m22:05:50.336784 [info ] [MainThread]:   schema: dbt
+[0m22:05:50.337112 [info ] [MainThread]:   connect_timeout: 10
+[0m22:05:50.337433 [info ] [MainThread]:   role: None
+[0m22:05:50.337726 [info ] [MainThread]:   search_path: None
+[0m22:05:50.337994 [info ] [MainThread]:   keepalives_idle: 0
+[0m22:05:50.338257 [info ] [MainThread]:   sslmode: None
+[0m22:05:50.338518 [info ] [MainThread]:   sslcert: None
+[0m22:05:50.338777 [info ] [MainThread]:   sslkey: None
+[0m22:05:50.339034 [info ] [MainThread]:   sslrootcert: None
+[0m22:05:50.339298 [info ] [MainThread]:   application_name: dbt
+[0m22:05:50.339677 [info ] [MainThread]:   autocommit: False
+[0m22:05:50.340076 [info ] [MainThread]:   retries: 1
+[0m22:05:50.340852 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m22:05:50.623739 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m22:05:51.067671 [debug] [MainThread]: Using postgres connection "debug"
+[0m22:05:51.068057 [debug] [MainThread]: On debug: select 1 as id
+[0m22:05:51.068318 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m22:05:51.132175 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "amazonbooks_dbt" does not exist
+
+[0m22:05:51.172693 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m22:05:51.173209 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m22:05:51.173504 [debug] [MainThread]: On debug: No close available on handle
+[0m22:05:51.173780 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m22:05:51.174326 [info ] [MainThread]: [31m1 check failed:[0m
+[0m22:05:51.174802 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "amazonbooks_dbt" does not exist
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m22:05:51.175352 [info ] [MainThread]: Your new dbt project "amazonbooks_dbt" was created!
+Initialized new project in D:\PROJEKT\program\databazove\2. rocnik\Databazove-technologie\week-11\1b\amazonbooks_dbt\amazonbooks_dbt
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m22:05:51.176287 [info ] [MainThread]: [31mYour profile may need adjustments. You can find the logs of `dbt debug` above[0m
+[0m22:05:51.177785 [debug] [MainThread]: Command `dbt init` succeeded at 22:05:51.177274 after 31.88 seconds
+[0m22:05:51.178206 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m22:05:51.178528 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002101299F6F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021012C1B530>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002100DADC490>]}
+[0m22:05:51.178898 [debug] [MainThread]: Flushing usage events
+[0m22:05:51.928034 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:06:20.558044 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017C2D99DE80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017C2B518E10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017C3035B890>]}
+
+
+============================== 22:06:20.563322 | 17ebc485-574d-43a1-9fd7-6f2fd0be6d4b ==============================
+[0m22:06:20.563322 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m22:06:20.563940 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Adam\\.dbt', 'invocation_command': 'dbt init amazonbooks_dbt', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m22:06:20.564294 [debug] [MainThread]: Tracking: tracking
+[0m22:06:20.592232 [info ] [MainThread]: A project called amazonbooks_dbt already exists here.
+[0m22:06:20.593808 [debug] [MainThread]: Command `dbt init` succeeded at 22:06:20.593538 after 0.19 seconds
+[0m22:06:20.594254 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017C3017FCE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017C303F0050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017C30373570>]}
+[0m22:06:20.595038 [debug] [MainThread]: Flushing usage events
+[0m22:06:21.366909 [debug] [MainThread]: An error was encountered while trying to flush usage events
